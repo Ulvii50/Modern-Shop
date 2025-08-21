@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Filters</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../CSS/style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>🛍️ Modern Shop</h1>
+    </header>
+
+    <div class="main-content">
+        <aside class="filters">
+            <h2>Filters</h2>
+
+            <div class="filter-group custom-dropdown-container">
+                <label>Category</label>
+                <div class="dropdown-trigger" data-filter-id="filterCategory">
+                    <span>All</span>
+                    <div class="arrow-icon"></div>
+                </div>
+                <div class="dropdown-menu">
+                    <div class="dropdown-item selected" data-value="">All</div>
+                    <div class="dropdown-item" data-value="Electronics">Electronics</div>
+                    <div class="dropdown-item" data-value="Clothes">Clothes</div>
+                    <div class="dropdown-item" data-value="Shoes">Shoes</div>
+                </div>
+            </div>
+
+            <div class="filter-group custom-dropdown-container">
+                <label>Availability</label>
+                <div class="dropdown-trigger" data-filter-id="inStockFilter">
+                    <span>All</span>
+                    <div class="arrow-icon"></div>
+                </div>
+                <div class="dropdown-menu">
+                    <div class="dropdown-item selected" data-value="all">All</div>
+                    <div class="dropdown-item" data-value="inStock">In Stock</div>
+                </div>
+            </div>
+
+            <div id="dynamicFilters">
+            </div>
+
+            <button id="clearFilters">Clear Filters</button>
+        </aside>
+
+        <section class="product-grid" id="productList">
+        </section>
+    </div>
+
+    <div id="detail-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn">&times;</span>
+            <div id="detail-box">
+            </div>
+        </div>
+    </div>
+
+    <script src="./Js/script.js"></script>
+</body>
+
+</html>
